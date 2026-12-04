@@ -13,21 +13,29 @@
         },
         "deliveryGroups": [
           {
+            "deliveryAddress": {
+              "countryCode": "US"
+            },
             "deliveryOptions": [
               {
-                "code": "STANDARD",
-                "handle": "std",
-                "title": "Standard"
+                "code": "ECONOMY",
+                "handle": "economy",
+                "title": "Economy"
               },
               {
-                "code": "EXPRESS",
-                "handle": "exp",
-                "title": "Express"
+                "code": "FREE_SHIPPING",
+                "handle": "free",
+                "title": "Free Shipping"
               },
               {
-                "code": "B2B_SHIPPING",
-                "handle": "b2b-1",
-                "title": "B2B Shipping"
+                "code": "UPS_GROUND",
+                "handle": "ups-ground",
+                "title": "UPS® Ground"
+              },
+              {
+                "code": "FEDEX_2_DAY",
+                "handle": "fedex-2day",
+                "title": "FedEx 2Day®"
               }
             ]
           }
@@ -38,12 +46,12 @@
       "operations": [
         {
           "deliveryOptionHide": {
-            "deliveryOptionHandle": "std"
+            "deliveryOptionHandle": "economy"
           }
         },
         {
           "deliveryOptionHide": {
-            "deliveryOptionHandle": "exp"
+            "deliveryOptionHandle": "free"
           }
         }
       ]

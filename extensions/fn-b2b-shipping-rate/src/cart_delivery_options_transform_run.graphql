@@ -8,6 +8,9 @@ query CartDeliveryOptionsTransformRunInput {
       }
     }
     deliveryGroups {
+      deliveryAddress {
+        countryCode
+      }
       deliveryOptions {
         code
         handle
